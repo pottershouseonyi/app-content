@@ -13,7 +13,7 @@
     },
     "events": {
       "url": "https://raw.githubusercontent.com/pottershouseonyi/app-content/main/events.json",
-      "version": 3
+      "version": 4
     },
     "theme": {
       "url": "https://raw.githubusercontent.com/pottershouseonyi/app-content/main/theme.json",
