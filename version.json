@@ -26,6 +26,14 @@
     "notifications": {
       "url": "https://raw.githubusercontent.com/pottershouseonyi/app-content/main/notifications.json",
       "version": 1
+    },
+    "hymns": {
+      "url": "https://raw.githubusercontent.com/pottershouseonyi/app-content/main/hymns.json",
+      "version": 1
+    },
+    "teens_lessons": {
+      "url": "https://raw.githubusercontent.com/pottershouseonyi/app-content/main/teens_lessons.json",
+      "version": 1
     }
   }
 }
