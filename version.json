@@ -17,7 +17,7 @@
     },
     "theme": {
       "url": "https://raw.githubusercontent.com/pottershouseonyi/app-content/main/theme.json",
-      "version": 1
+      "version": 2
     },
     "about": {
       "url": "https://raw.githubusercontent.com/pottershouseonyi/app-content/main/about.json",
