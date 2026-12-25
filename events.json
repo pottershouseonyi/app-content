@@ -1,133 +1,15 @@
 {
   "year": 2027,
+  "last_updated": "2026-12-25",
   "events": [
-    {
-      "title": "Dedication Week",
-      "startDate": "2026-01-10",
-      "endDate": "2026-01-31",
-      "category": "special",
-      "description": "Dedication Week.",
-      "location": null
-    },
-    {
-      "title": "Strategic Leadership Retreat",
-      "startDate": "2026-02-16",
-      "endDate": "2026-02-18",
-      "category": "conference",
-      "description": "Strategic Leadership Retreat.",
-      "location": "Zonal/Regional Coordinators"
-    },
-    {
-      "title": "General Council Meeting",
-      "startDate": "2026-02-19",
-      "endDate": null,
-      "category": "conference",
-      "description": "General Council Meeting.",
-      "location": null
-    },
-    {
-      "title": "Keep The Vision Alive (KVA)",
-      "startDate": "2026-03-11",
-      "endDate": "2026-03-14",
-      "category": "conference",
-      "description": "Keep The Vision Alive.",
-      "location": "Regional"
-    },
-    {
-      "title": "Easter Revivals",
-      "startDate": "2026-03-26",
-      "endDate": "2026-03-28",
-      "category": "revival",
-      "description": "Easter Revivals.",
-      "location": "Local Churches"
-    },
-    {
-      "title": "Church Leaders/Workers Retreat",
-      "startDate": "2026-04-22",
-      "endDate": "2026-04-24",
-      "category": "conference",
-      "description": "Church Leaders/Workers Retreat.",
-      "location": "Zonal/Region"
-    },
-    {
-      "title": "NEM Month of Prayers",
-      "startDate": "2026-06-01",
-      "endDate": "2026-06-30",
-      "category": "prayer",
-      "description": "NEM Month of Prayers.",
-      "location": "All Local Churches"
-    },
-    {
-      "title": "Great Commission Month",
-      "startDate": "2026-07-01",
-      "endDate": "2026-07-31",
-      "category": "missions",
-      "description": "Great Commission Month.",
-      "location": "All Local Churches"
-    },
-    {
-      "title": "Pastors and Wives Conference",
-      "startDate": "2026-08-03",
-      "endDate": "2026-08-06",
-      "category": "conference",
-      "description": "Pastors and Wives Conference.",
-      "location": null
-    },
-    {
-      "title": "National Women Conference",
-      "startDate": "2026-08-24",
-      "endDate": "2026-08-27",
-      "category": "conference",
-      "description": "National Women Conference.",
-      "location": null
-    },
-    {
-      "title": "NEM Youths Revival (Sonship)",
-      "startDate": "2026-08-31",
-      "endDate": "2026-09-03",
-      "category": "youth",
-      "description": "NEM Youths Revival (Sonship).",
-      "location": "Zonal/Region"
-    },
-    {
-      "title": "Pastors Appreciation",
-      "startDate": "2026-10-31",
-      "endDate": null,
-      "category": "appreciation",
-      "description": "Pastors Appreciation.",
-      "location": null
-    },
-    {
-      "title": "Mission's Month",
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-30",
-      "category": "missions",
-      "description": "Mission's Month.",
-      "location": "All Local Churches"
-    },
-    {
-      "title": "General Council Meeting",
-      "startDate": "2026-11-05",
-      "endDate": null,
-      "category": "conference",
-      "description": "General Council Meeting.",
-      "location": null
-    },
-    {
-      "title": "Annual Thanksgiving",
-      "startDate": "2026-12-13",
-      "endDate": null,
-      "category": "thanksgiving",
-      "description": "Annual Thanksgiving service.",
-      "location": null
-    },
     {
       "title": "Dedication Week",
       "startDate": "2027-01-10",
       "endDate": "2027-01-31",
       "category": "special",
       "description": "Dedication Week.",
-      "location": null
+      "location": null,
+      "isAllDay": true
     },
     {
       "title": "Strategic Leadership Retreat",
@@ -135,7 +17,8 @@
       "endDate": "2027-02-18",
       "category": "conference",
       "description": "Strategic Leadership Retreat.",
-      "location": "Zonal/Regional Coordinators"
+      "location": "Zonal/Regional Coordinators",
+      "isAllDay": true
     },
     {
       "title": "General Council Meeting",
@@ -143,7 +26,8 @@
       "endDate": null,
       "category": "conference",
       "description": "General Council Meeting.",
-      "location": null
+      "location": null,
+      "isAllDay": true
     },
     {
       "title": "Keep The Vision Alive (KVA)",
@@ -151,7 +35,8 @@
       "endDate": "2027-03-14",
       "category": "conference",
       "description": "Keep The Vision Alive.",
-      "location": "Regional"
+      "location": "Regional",
+      "isAllDay": true
     },
     {
       "title": "Easter Revivals",
@@ -159,7 +44,8 @@
       "endDate": "2027-03-28",
       "category": "revival",
       "description": "Easter Revivals.",
-      "location": "Local Churches"
+      "location": "Local Churches",
+      "isAllDay": true
     },
     {
       "title": "Church Leaders/Workers Retreat",
@@ -167,7 +53,8 @@
       "endDate": "2027-04-24",
       "category": "conference",
       "description": "Church Leaders/Workers Retreat.",
-      "location": "Zonal/Region"
+      "location": "Zonal/Region",
+      "isAllDay": true
     },
     {
       "title": "NEM Month of Prayers",
@@ -175,7 +62,8 @@
       "endDate": "2027-06-30",
       "category": "prayer",
       "description": "NEM Month of Prayers.",
-      "location": "All Local Churches"
+      "location": "All Local Churches",
+      "isAllDay": true
     },
     {
       "title": "Great Commission Month",
@@ -183,7 +71,8 @@
       "endDate": "2027-07-31",
       "category": "missions",
       "description": "Great Commission Month.",
-      "location": "All Local Churches"
+      "location": "All Local Churches",
+      "isAllDay": true
     },
     {
       "title": "Pastors and Wives Conference",
@@ -191,7 +80,8 @@
       "endDate": "2027-08-06",
       "category": "conference",
       "description": "Pastors and Wives Conference.",
-      "location": null
+      "location": null,
+      "isAllDay": true
     },
     {
       "title": "National Women Conference",
@@ -199,7 +89,8 @@
       "endDate": "2027-08-27",
       "category": "conference",
       "description": "National Women Conference.",
-      "location": null
+      "location": null,
+      "isAllDay": true
     },
     {
       "title": "NEM Youths Revival (Sonship)",
@@ -207,7 +98,8 @@
       "endDate": "2027-09-03",
       "category": "youth",
       "description": "NEM Youths Revival (Sonship).",
-      "location": "Zonal/Region"
+      "location": "Zonal/Region",
+      "isAllDay": true
     },
     {
       "title": "Pastors Appreciation",
@@ -215,7 +107,8 @@
       "endDate": null,
       "category": "appreciation",
       "description": "Pastors Appreciation.",
-      "location": null
+      "location": null,
+      "isAllDay": true
     },
     {
       "title": "Mission's Month",
@@ -223,7 +116,8 @@
       "endDate": "2027-11-30",
       "category": "missions",
       "description": "Mission's Month.",
-      "location": "All Local Churches"
+      "location": "All Local Churches",
+      "isAllDay": true
     },
     {
       "title": "General Council Meeting",
@@ -231,7 +125,8 @@
       "endDate": null,
       "category": "conference",
       "description": "General Council Meeting.",
-      "location": null
+      "location": null,
+      "isAllDay": true
     },
     {
       "title": "Annual Thanksgiving",
@@ -239,8 +134,8 @@
       "endDate": null,
       "category": "thanksgiving",
       "description": "Annual Thanksgiving service.",
-      "location": null
+      "location": null,
+      "isAllDay": true
     }
-  ],
-  "last_updated": "2026-11-14"
+  ]
 }
